@@ -1,0 +1,19 @@
+{
+  "name": "user-management-api",
+  "version": "1.0.0",
+  "description": "User Management REST API built with Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "user-management"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
